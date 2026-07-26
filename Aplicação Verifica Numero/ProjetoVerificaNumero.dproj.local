@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/07/16 23:25:32.000.456,=D:\MoscaBrancaDev\projetos\Unit1.pas</Transaction>
+    <Transaction>2026/07/19 15:21:46.000.371,=D:\MoscaBrancaDev\projetos\Unit1.pas</Transaction>
+    <Transaction>2026/07/19 15:25:33.000.738,D:\MoscaBrancaDev\projetos\Unit1.pas=D:\MoscaBrancaDevProf\roteiros\CursoBasicoDelphi\Aula 05\Aplicação Verifica Numero\Principal.pas</Transaction>
+    <Transaction>2026/07/19 15:25:33.000.738,D:\MoscaBrancaDev\projetos\Unit1.dfm=D:\MoscaBrancaDevProf\roteiros\CursoBasicoDelphi\Aula 05\Aplicação Verifica Numero\Principal.dfm</Transaction>
+    <Transaction>2026/07/19 15:25:48.000.241,D:\MoscaBrancaDev\projetos\Project1.dproj=D:\MoscaBrancaDevProf\roteiros\CursoBasicoDelphi\Aula 05\Aplicação Verifica Numero\ProjetoVerificaNumero.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
